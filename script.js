@@ -59,7 +59,7 @@ if (!calm && 'IntersectionObserver' in window) {
     const targets = document.querySelectorAll(
         '.block-head, .info-card, .forest-panel, .butter-cta, .fact-box, .story > *, .split-col, ' +
         '.about-toolkit, .process-list li, .value-card, .faq details, .about-cta, ' +
-        '.project-featured, .project-card, .contact-intro, .contact-left > *, .mail-frame, .contact-channels li'
+        '.project-featured, .project-card, .contact-intro, .contact-left > *, .contact-channels li'
     );
     const revealer = new IntersectionObserver((entries) => {
         entries.filter((entry) => entry.isIntersecting).forEach((entry, order) => {
