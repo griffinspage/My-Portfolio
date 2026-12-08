@@ -1,59 +1,108 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
+    <title>Contact — Griffins Oinde</title>
+    <meta name="description" content="Get in touch with Griffins Oinde about a web project or a full stack role.">
+    <link class="favicon" rel="icon" type="image/jpeg" href="images/download.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="script.js" defer></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 </head>
-<body id="bodycontact">
-    <header>
-        <div>
-            <!-- Image header -->
-        <img class="image-head" src="download.jpg">
-        </div>
-        <div>
-            <nav id="nav-links">
-                <a class="link-buttons" href="index.html">Home</a>
-                <a class="link-buttons" href="about.html">About</a>
-                <a class="link-buttons" href="projects.html">Projects</a>
-                <a class="link-buttons" href="contact.html">Contact</a>
-            </nav>
-        </div>
-     </header>
-     <div class="contact-container">
-        <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
-            <div class="contact-left-title" >
-                <h2>Get in touch With me</h2>
-                <hr>
+<body id="bodycontact" class="contact-page">
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img class="image-head" src="images/download.jpg" alt="">
+            <span class="brand-name">Griffins Oinde</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="nav-links" aria-label="Main">
+            <a class="link-buttons" href="index.html">Home</a>
+            <a class="link-buttons" href="about.html">About</a>
+            <a class="link-buttons" href="projects.html">Projects</a>
+            <a class="link-buttons nav-cta" href="contact.html" aria-current="page">Contact</a>
+        </nav>
+    </header>
+
+    <main class="contact-main">
+        <section class="contact-intro">
+            <h1>Let's build something good</h1>
+            <p>Have a project, a role or a question? Send me a few lines about it and
+                I'll get back to you.</p>
+        </section>
+
+        <div class="contact-container">
+            <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
+                <div class="contact-left-title">
+                    <h2>Get in touch with me</h2>
+                    <hr>
+                </div>
+                <input type="hidden" name="access_key" value= storage.getItem ("access_key") from .env.local>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" class="contact-inputs" placeholder="Your name" autocomplete="name" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" class="contact-inputs" placeholder="email@address" autocomplete="email" required>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" class="contact-inputs" placeholder="What would you like to build?" required></textarea>
+                <button type="submit">Submit <img src="images/arrow%20button.png" alt=""></button>
+            </form>
+            <div class="contact-right">
+                <div class="mail-frame">
+                    <img class="mail" src="images/mail%20image.webp" alt="Mailbox with a glowing envelope">
+                </div>
+                <ul class="contact-channels">
+                    <li><a href="https://www.linkedin.com/in/griffins-oinde-9a1b4a1b3/" target="_blank" rel="noopener"><ion-icon name="logo-linkedin"></ion-icon>Connect on LinkedIn</a></li>
+                    <li><a href="https://github.com/griffinspage" target="_blank" rel="noopener"><ion-icon name="logo-github"></ion-icon>See my code on GitHub</a></li>
+                    <li><a href="https://www.instagram.com/mc.gri_ffins" target="_blank" rel="noopener"><ion-icon name="logo-instagram"></ion-icon>Follow on Instagram</a></li>
+                </ul>
             </div>
-            <input type="hidden" name="access_key" value="d4d0f63e-3a9c-44ed-b54b-ceba7c610ac4">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" class="contact-inputs" placeholder="Name" required>
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" class="contact-inputs" placeholder="email@address" required>
-            <label for="message">Message</label>
-            <textarea id="message" name="message" class="contact-inputs" placeholder="Message" required></textarea>
-            <button type="submit">Submit <img src="arrow button.png" alt="Arrow"></button>
-        </form>
-        <div class="contact-right">
-            <img class="mail" src="mail image.webp" alt="mailboximage">
         </div>
-     </div>
+
+        <section class="contact-next">
+            <h2>What happens next</h2>
+            <div class="card-grid">
+                <div class="info-card">
+                    <h3>You write</h3>
+                    <p>Share your idea, your goals and any deadline. Rough notes are fine.</p>
+                </div>
+                <div class="info-card">
+                    <h3>We talk</h3>
+                    <p>I ask questions, suggest an approach and agree the scope with you.</p>
+                </div>
+                <div class="info-card">
+                    <h3>I build</h3>
+                    <p>You see progress as it happens, right up to launch.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="socials">
+            <a class="social-icons" href="https://www.linkedin.com/in/griffins-oinde-9a1b4a1b3/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+            <a class="social-icons" href="https://github.com/griffinspage" target="_blank" rel="noopener" aria-label="GitHub">
+                <ion-icon name="logo-github"></ion-icon>
+            </a>
+            <a class="social-icons" href="https://www.instagram.com/mc.gri_ffins" target="_blank" rel="noopener" aria-label="Instagram">
+                <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <p>&copy; 2026 Griffins Oinde. All rights reserved.</p>
+    </footer>
 </body>
 </html>
-
- <footer>
-            <div class="socials">
-                <a class="social-icons" href="https://www.linkedin.com/in/griffins-oinde-9a1b4a1b3/" target="_blank">
-                    <ion-icon name="logo-linkedin"></ion-icon>
-                </a>
-                <a class="social-icons" href="https://github.com/griffinspage" target="_blank">
-                    <ion-icon name="logo-github"></ion-icon>
-                </a>
-                <a class="social-icons" href="https://www.instagram.com/mc.gri_ffins" target="_blank">
-                    <ion-icon name="logo-instagram"></ion-icon>
-                </a>
-            </div>
-            <p>&copy; 2024 Griffins Oinde. All rights reserved.</p>
-        </footer>

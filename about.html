@@ -4,26 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About — Griffins Oinde</title>
-    <link class="favicon" rel="icon" type="image" href="download.jpg">
+    <meta name="description" content="About Griffins Oinde, a full stack web developer: skills, approach and way of working.">
+    <link class="favicon" rel="icon" type="image/jpeg" href="images/download.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="script.js" defer></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 </head>
 <body class="about-page">
-    <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
-    <header>
-        <div>
-            <img class="image-head" src="download.jpg">
-        </div>
-        <div>
-            <nav id="nav-links">
-                <a class="link-buttons" href="index.html">Home</a>
-                <a class="link-buttons" href="about.html">About</a>
-                <a class="link-buttons" href="projects.html">Projects</a>
-                <a id="contact" class="link-buttons" href="contact.html">Contact</a>
-            </nav>
-        </div>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img class="image-head" src="images/download.jpg" alt="">
+            <span class="brand-name">Griffins Oinde</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="nav-links" aria-label="Main">
+            <a class="link-buttons" href="index.html">Home</a>
+            <a class="link-buttons" href="about.html" aria-current="page">About</a>
+            <a class="link-buttons" href="projects.html">Projects</a>
+            <a class="link-buttons nav-cta" href="contact.html">Contact</a>
+        </nav>
     </header>
 
     <main class="about-main">
@@ -32,7 +37,7 @@
         <section class="hero-grid">
             <div class="hero-copy reveal reveal-1">
                 <span class="badge-pill"><span class="badge-dot"></span>Ready to explore?</span>
-                <h1 class="about-title">I build transform ideas to realities<br>not just the part you see.</h1>
+                <h1 class="about-title">I transform ideas into reality,<br>not just the part you see.</h1>
                 <p class="about-lead">
                     I’m Griffins Oinde, a full-stack web developer passionate about 
                     turning ideas into impactful digital experiences. I build modern, 
@@ -55,10 +60,10 @@
             </div>
             <div class="hero-photo-wrap reveal reveal-2">
                 <div class="hero-photo-frame">
-                    <img src="cover.png" alt="Griffins Oinde" class="hero-photo">
-                    <span class="photo-badge">
-                        <span class="badge-dot"></span> <href="contact.html">Contact me</href>
-                    </span>
+                    <img src="images/cover.png" alt="Griffins Oinde" class="hero-photo">
+                    <a class="photo-badge" href="contact.html">
+                        <span class="badge-dot"></span>Contact me
+                    </a>
                 </div>
             </div>
         </section>
@@ -87,6 +92,21 @@
             </div>
         </section>
 
+        <!-- Story -->
+        <section class="block story">
+            <div>
+                <h2>The developer behind the screen</h2>
+                <p>What I enjoy most about web development is the moment an idea becomes
+                    something you can click. A rough thought turns into a page, the page
+                    starts talking to a server, and suddenly people can use it.</p>
+                <p>That is why I work across the full stack. Knowing how the database
+                    behaves makes me better at designing the screen, and caring about the
+                    screen reminds me who the code is for.</p>
+            </div>
+            <blockquote class="pull-quote">Good software feels simple to use because
+                someone took care of the hard parts.</blockquote>
+        </section>
+
         <!-- What I build -->
         <section class="about-split">
             <div class="split-col">
@@ -109,6 +129,30 @@
                     it looks on day one.
                 </p>
             </div>
+        </section>
+
+        <!-- Layers -->
+        <section class="block forest-panel">
+            <h2>What happens behind one click</h2>
+            <p>Someone presses a button on your site. Here is what I look after before they see a result.</p>
+            <ul class="layer-list">
+                <li>
+                    <h3>The page</h3>
+                    <p>It responds at once, so your visitor is never left wondering.</p>
+                </li>
+                <li>
+                    <h3>The checks</h3>
+                    <p>The site confirms who is asking and that everything is in order.</p>
+                </li>
+                <li>
+                    <h3>The records</h3>
+                    <p>Their information is stored safely and found again in moments.</p>
+                </li>
+                <li>
+                    <h3>The result</h3>
+                    <p>They get what they came for, quickly and without surprises.</p>
+                </li>
+            </ul>
         </section>
 
         <!-- Toolkit -->
@@ -237,6 +281,29 @@
             </div>
         </section>
 
+        <!-- FAQ -->
+        <section class="block faq">
+            <div class="block-head">
+                <h2>Good to know</h2>
+            </div>
+            <details>
+                <summary>Do you work on the frontend or the backend?</summary>
+                <p>Both. I can build a full application alone, or join a team and take either side.</p>
+            </details>
+            <details>
+                <summary>Can you improve a site that already exists?</summary>
+                <p>Yes. I can fix layouts, make pages responsive, add features or connect a backend to a static site.</p>
+            </details>
+            <details>
+                <summary>What do you need from me to start?</summary>
+                <p>A short description of the problem, who will use the site and any examples you like. We can work out the details together.</p>
+            </details>
+            <details>
+                <summary>Are you open to full-time roles?</summary>
+                <p>Yes, I am open to full-time opportunities as well as individual projects.</p>
+            </details>
+        </section>
+
         <!-- CTA -->
         <section class="about-cta">
             <h2>Have a project in mind?</h2>
@@ -246,19 +313,25 @@
 
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <div class="socials">
-            <a class="social-icons" href="https://www.linkedin.com/in/griffins-oinde-9a1b4a1b3/" target="_blank">
+            <a class="social-icons" href="https://www.linkedin.com/in/griffins-oinde-9a1b4a1b3/" target="_blank" rel="noopener" aria-label="LinkedIn">
                 <ion-icon name="logo-linkedin"></ion-icon>
             </a>
-            <a class="social-icons" href="https://github.com/griffinspage" target="_blank">
+            <a class="social-icons" href="https://github.com/griffinspage" target="_blank" rel="noopener" aria-label="GitHub">
                 <ion-icon name="logo-github"></ion-icon>
             </a>
-            <a class="social-icons" href="https://www.instagram.com/mc.gri_ffins" target="_blank">
+            <a class="social-icons" href="https://www.instagram.com/mc.gri_ffins" target="_blank" rel="noopener" aria-label="Instagram">
                 <ion-icon name="logo-instagram"></ion-icon>
             </a>
         </div>
-        <p>&copy; 2024 Griffins Oinde. All rights reserved.</p>
+        <nav class="footer-links" aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <p>&copy; 2026 Griffins Oinde. All rights reserved.</p>
     </footer>
 </body>
 </html>

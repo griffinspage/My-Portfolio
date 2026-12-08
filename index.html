@@ -3,84 +3,229 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Griffins page</title>
-    <link class="favicon" rel="icon" type="image" href="download.jpg">
+    <title>Griffins Oinde — Full Stack Web Developer</title>
+    <meta name="description" content="Griffins Oinde is a full stack web developer building responsive interfaces, APIs and databases.">
+    <link class="favicon" rel="icon" type="image/jpeg" href="images/download.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="script.js" defer></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 </head>
-<body >
-    <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
-    <header>
-        <div>
-            <!-- Image header -->
-        <img class="image-head" src="download.jpg">
-        </div>
-        <div>
-            <nav id="nav-links">
-                <a class="link-buttons" href="index.html">Home</a>
-                <a class="link-buttons" href="about.html">About</a>
-                <a class="link-buttons" href="projects.html">Projects</a>
-                <a id="contact" class="link-buttons" href="contact.html">Contact</a>
-            </nav>
-        </div>
-     </header>
-        <!-- Main Section -->
-        <main>
-            <section class="introduction">
-        
-                <div class="second-container">
-                    <div class="text">
-                        <h1>Hi, I'm Griffins Oinde, A fullstack web developer</h1>
+<body class="home-page">
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img class="image-head" src="images/download.jpg" alt="">
+            <span class="brand-name">Griffins Oinde</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="nav-links" aria-label="Main">
+            <a class="link-buttons" href="index.html" aria-current="page">Home</a>
+            <a class="link-buttons" href="about.html">About</a>
+            <a class="link-buttons" href="projects.html">Projects</a>
+            <a class="link-buttons nav-cta" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="introduction">
+            <div class="second-container">
+                <div class="text">
+                    <h1>Hi, I'm Griffins Oinde, A fullstack web developer</h1>
+                </div>
+                <div id="Welcome">
+                    <p>Welcome to my page and experience the best web development
+                        for both frontend and backend</p>
+                </div>
+                <div class="cv-button">
+                    <a href="griffinspage" target="_blank" download>
+                        <button class="download-cv">Download CV</button>
+                    </a>
+                    <a class="btn-secondary work-link" href="projects.html">View my work</a>
+                </div>
+                <div class="socials">
+                    <a class="social-icons" href="https://www.linkedin.com/in/griffins-oinde-9a1b4a1b3/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <ion-icon name="logo-linkedin"></ion-icon>
+                    </a>
+                    <a class="social-icons" href="https://github.com/griffinspage" target="_blank" rel="noopener" aria-label="GitHub">
+                        <ion-icon name="logo-github"></ion-icon>
+                    </a>
+                    <a class="social-icons" href="https://www.instagram.com/mc.gri_ffins" target="_blank" rel="noopener" aria-label="Instagram">
+                        <ion-icon name="logo-instagram"></ion-icon>
+                    </a>
+                </div>
+            </div>
+            <div class="flip-container">
+                <div class="portrait">
+                    <img id="profile" src="images/cover.png" alt="Griffins Oinde">
+                    <div class="shutter" aria-hidden="true">
+                        <span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span>
                     </div>
-                    <div id="Welcome">
-                        <p >Welcome to my page and and experience the best web development
-                            for both frontend and backend</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="home-sections">
+
+            <!-- Moving strip -->
+            <div class="marquee">
+                <ul aria-label="Things I build">
+                    <li>Websites</li>
+                    <li>Online stores</li>
+                    <li>Web apps</li>
+                    <li>Booking systems</li>
+                    <li>Business dashboards</li>
+                    <li>Blogs</li>
+                    <li>Redesigns</li>
+                    <li>Mobile-friendly design</li>
+                </ul>
+                <ul aria-hidden="true">
+                    <li>Websites</li>
+                    <li>Online stores</li>
+                    <li>Web apps</li>
+                    <li>Booking systems</li>
+                    <li>Business dashboards</li>
+                    <li>Blogs</li>
+                    <li>Redesigns</li>
+                    <li>Mobile-friendly design</li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <section class="block">
+                <div class="block-head">
+                    <h2>What I can build for you</h2>
+                    <p>From a single polished page to a complete application, I handle the
+                        design of the interface and everything that runs behind it.</p>
+                </div>
+                <div class="card-grid">
+                    <div class="info-card">
+                        <div class="icon-tile"><ion-icon name="desktop-outline"></ion-icon></div>
+                        <h3>Web applications</h3>
+                        <p>Online tools your customers or team can sign in to and use from anywhere.</p>
                     </div>
-                    <div class="cv-button">
-                        <a href="griffinspage" target="_blank" download>
-                            <button class="download-cv">Download CV</button>
-                        </a>
-                        </div>
-                        <div class="socials">
-                            <a class="social-icons" href="https://www.linkedin.com/in/griffins-oinde-9a1b4a1b3/" target="_blank">
-                                <ion-icon name="logo-linkedin"></ion-icon>
-                            </a>
-                            <a class="social-icons" href="https://github.com/griffinspage" target="_blank">
-                                <ion-icon name="logo-github"></ion-icon>
-                            </a>
-                            <a class="social-icons" href="https://www.instagram.com/mc.gri_ffins" target="_blank">
-                                <ion-icon name="logo-instagram"></ion-icon>
-                            </a>
-                        </div>
+                    <div class="info-card">
+                        <div class="icon-tile"><ion-icon name="phone-portrait-outline"></ion-icon></div>
+                        <h3>Responsive websites</h3>
+                        <p>Sites that read well and load quickly on a phone, a tablet or a wide monitor.</p>
                     </div>
-                    
-                <div class="flip-container">
-                    <img id="profile" src="cover.png" alt="profile">
+                    <div class="info-card">
+                        <div class="icon-tile"><ion-icon name="server-outline"></ion-icon></div>
+                        <h3>Behind the scenes</h3>
+                        <p>Secure logins, payments and bookings that simply work every time.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon-tile"><ion-icon name="file-tray-stacked-outline"></ion-icon></div>
+                        <h3>Organised information</h3>
+                        <p>Your customers, orders and records kept safe and easy to find.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon-tile"><ion-icon name="cart-outline"></ion-icon></div>
+                        <h3>Online stores</h3>
+                        <p>A shop that shows your products, takes payments and keeps track of orders.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon-tile"><ion-icon name="build-outline"></ion-icon></div>
+                        <h3>Fixes and upgrades</h3>
+                        <p>Existing sites made faster, tidier and mobile friendly, without starting over.</p>
+                    </div>
                 </div>
             </section>
-            <!-- Skills section -->
-            <section class="skills">
-        
-                <!-- <div class="skills-text">
-                    <p class="popup-text">Creative web developer passionate about clean code, responsive design,
-                        and building seamless digital experiences that solve real-world
-                        problems effectively.</p>
-                </div> -->
+
+            <!-- Full stack -->
+            <section class="block forest-panel forest-split idea-panel">
+                <div>
+                    <h2>From your idea to the real thing</h2>
+                    <p>You bring the idea and I take care of the rest. One person looks after
+                        your whole project, from the first sketch to the day it goes live.</p>
+                    <ul class="tick-list">
+                        <li>Easy for your customers to use</li>
+                        <li>Ready to grow along with you</li>
+                        <li>Clear updates, with no jargon</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="idea-stage">
+                        <div class="mock-site" role="img" aria-label="Example of a finished website">
+                            <div class="mock-bar"><span>Your business</span><span class="mock-live">Now live</span></div>
+                            <div class="mock-hero">
+                                <strong>Open to the whole world</strong>
+                                <span>Visit us</span>
+                            </div>
+                            <div class="mock-tiles">
+                                <span><ion-icon name="cart-outline"></ion-icon>Shop</span>
+                                <span><ion-icon name="calendar-outline"></ion-icon>Book</span>
+                                <span><ion-icon name="chatbubbles-outline"></ion-icon>Chat</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </section>
-        </main>
-         <!-- Footer -->
-        <footer>
-            <div class="socials">
-                <a class="social-icons" href="https://www.linkedin.com/in/griffins-oinde-9a1b4a1b3/" target="_blank">
-                    <ion-icon name="logo-linkedin"></ion-icon>
-                </a>
-                <a class="social-icons" href="https://github.com/griffinspage" target="_blank">
-                    <ion-icon name="logo-github"></ion-icon>
-                </a>
-                <a class="social-icons" href="https://www.instagram.com/mc.gri_ffins" target="_blank">
-                    <ion-icon name="logo-instagram"></ion-icon>
-                </a>
-            </div>
-            <p>&copy; 2024 Griffins Oinde. All rights reserved.</p>
-        </footer>
+
+            <!-- Selected work -->
+            <section class="block">
+                <div class="block-head">
+                    <h2>Selected work</h2>
+                    <p>A few of the projects on my bench. Each one covers both the part you
+                        see and the part you don't.</p>
+                </div>
+                <div class="card-grid">
+                    <a class="info-card work-card" href="projects.html#ecommerce">
+                        <span class="category-tag">E-Commerce</span>
+                        <h3>E-Commerce Platform</h3>
+                        <p>An online store where shoppers browse, fill a cart and pay in a few clicks.</p>
+                    </a>
+                    <a class="info-card work-card" href="projects.html#chat">
+                        <span class="category-tag">Real-Time</span>
+                        <h3>Real-Time Chat App</h3>
+                        <p>Instant messaging with private rooms and conversations you can come back to.</p>
+                    </a>
+                    <a class="info-card work-card" href="projects.html#tasks">
+                        <span class="category-tag">Productivity</span>
+                        <h3>Task Manager App</h3>
+                        <p>A shared task board with drag-and-drop columns, due dates and assignments.</p>
+                    </a>
+                </div>
+                <div class="block-more">
+                    <a class="btn-secondary work-link" href="projects.html">See all projects</a>
+                </div>
+            </section>
+
+            <!-- Call to action -->
+            <section class="butter-cta">
+                <div>
+                    <h2>Have an idea you want built?</h2>
+                    <p>Tell me what you have in mind and I'll help you work out the next step.</p>
+                </div>
+                <a href="contact.html">Get in touch</a>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="socials">
+            <a class="social-icons" href="https://www.linkedin.com/in/griffins-oinde-9a1b4a1b3/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+            <a class="social-icons" href="https://github.com/griffinspage" target="_blank" rel="noopener" aria-label="GitHub">
+                <ion-icon name="logo-github"></ion-icon>
+            </a>
+            <a class="social-icons" href="https://www.instagram.com/mc.gri_ffins" target="_blank" rel="noopener" aria-label="Instagram">
+                <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <p>&copy; 2026 Griffins Oinde. All rights reserved.</p>
+    </footer>
 </body>
 </html>

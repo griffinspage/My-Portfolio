@@ -4,26 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects — Griffins Oinde</title>
-    <link class="favicon" rel="icon" type="image" href="download.jpg">
+    <meta name="description" content="Full stack web projects by Griffins Oinde, from interface to database.">
+    <link class="favicon" rel="icon" type="image/jpeg" href="images/download.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="script.js" defer></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 </head>
 <body class="projects-page">
-    <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
-    <header>
-        <div>
-            <img class="image-head" src="download.jpg">
-        </div>
-        <div>
-            <nav id="nav-links">
-                <a class="link-buttons" href="index.html">Home</a>
-                <a class="link-buttons" href="about.html">About</a>
-                <a class="link-buttons" href="projects.html">Projects</a>
-                <a id="contact" class="link-buttons" href="contact.html">Contact</a>
-            </nav>
-        </div>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img class="image-head" src="images/download.jpg" alt="">
+            <span class="brand-name">Griffins Oinde</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="nav-links" aria-label="Main">
+            <a class="link-buttons" href="index.html">Home</a>
+            <a class="link-buttons" href="about.html">About</a>
+            <a class="link-buttons" href="projects.html" aria-current="page">Projects</a>
+            <a class="link-buttons nav-cta" href="contact.html">Contact</a>
+        </nav>
     </header>
 
     <main class="projects-main">
@@ -35,8 +40,7 @@
                 <h1 class="about-title">Real projects, built end to end.</h1>
                 <p class="about-lead">
                     A snapshot of what I've designed, built, and shipped — from the
-                    interface down to the database. Replace these with your own project
-                    names, descriptions, and links.
+                    interface down to the database.
                 </p>
                 <div class="hero-actions">
                     <a class="btn-primary" href="contact.html">Work with me</a>
@@ -57,7 +61,7 @@
         </section>
 
         <!-- Featured project -->
-        <section class="project-featured">
+        <section class="project-featured" id="ecommerce">
             <div class="featured-label">
                 <div class="icon-tile icon-tile-lg"><ion-icon name="cart-outline"></ion-icon></div>
                 <span class="split-index">Featured</span>
@@ -85,10 +89,43 @@
             </div>
         </section>
 
+        <!-- Inside the featured build -->
+        <section class="block forest-panel">
+            <h2>How it works for a shopper</h2>
+            <p>The journey from browsing to a confirmed order.</p>
+            <ul class="layer-list">
+                <li>
+                    <h3>Browse</h3>
+                    <p>Shoppers look through the products and fill their cart.</p>
+                </li>
+                <li>
+                    <h3>Check</h3>
+                    <p>The store confirms the price and that the item is in stock.</p>
+                </li>
+                <li>
+                    <h3>Pay</h3>
+                    <p>Payment goes through Stripe, a trusted payment provider.</p>
+                </li>
+                <li>
+                    <h3>Confirm</h3>
+                    <p>The order is saved and the stock count updates.</p>
+                </li>
+            </ul>
+        </section>
+
         <!-- Project grid -->
+        <div class="block-head" id="more-projects">
+            <h2>More projects</h2>
+            <p>Filter by the kind of work you want to see.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full stack</button>
+            <button class="filter-btn" type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
+        </div>
         <section class="project-grid">
 
-            <article class="project-card">
+            <article class="project-card" id="tasks" data-type="fullstack">
                 <div class="icon-tile"><ion-icon name="checkbox-outline"></ion-icon></div>
                 <span class="category-tag">Productivity</span>
                 <h2>Task Manager App</h2>
@@ -96,6 +133,10 @@
                     A collaborative task board with drag-and-drop status columns, due
                     dates, and per-user assignments, backed by a Node.js API.
                 </p>
+                <ul class="tick-list">
+                    <li>Drag-and-drop status columns</li>
+                    <li>Due dates and assignments per user</li>
+                </ul>
                 <div class="tag-row">
                     <span class="tag-pill">React</span>
                     <span class="tag-pill">Express</span>
@@ -107,7 +148,7 @@
                 </div>
             </article>
 
-            <article class="project-card">
+            <article class="project-card" id="chat" data-type="fullstack">
                 <div class="icon-tile"><ion-icon name="chatbubbles-outline"></ion-icon></div>
                 <span class="category-tag">Real-Time</span>
                 <h2>Real-Time Chat App</h2>
@@ -115,6 +156,10 @@
                     A messaging app with live updates over WebSockets, private rooms,
                     and message history stored per conversation.
                 </p>
+                <ul class="tick-list">
+                    <li>Messages arrive instantly</li>
+                    <li>Private rooms with saved history</li>
+                </ul>
                 <div class="tag-row">
                     <span class="tag-pill">JavaScript</span>
                     <span class="tag-pill">Socket.io</span>
@@ -126,7 +171,7 @@
                 </div>
             </article>
 
-            <article class="project-card">
+            <article class="project-card" id="blog" data-type="fullstack">
                 <div class="icon-tile"><ion-icon name="newspaper-outline"></ion-icon></div>
                 <span class="category-tag">Content / CMS</span>
                 <h2>Blog CMS &amp; Dashboard</h2>
@@ -134,6 +179,10 @@
                     A content management system with an admin dashboard for drafting,
                     scheduling, and publishing posts, plus a public-facing blog.
                 </p>
+                <ul class="tick-list">
+                    <li>Draft, schedule and publish posts</li>
+                    <li>Admin dashboard plus public blog</li>
+                </ul>
                 <div class="tag-row">
                     <span class="tag-pill">React</span>
                     <span class="tag-pill">Node.js</span>
@@ -145,7 +194,7 @@
                 </div>
             </article>
 
-            <article class="project-card">
+            <article class="project-card" id="builder" data-type="frontend">
                 <div class="icon-tile"><ion-icon name="layers-outline"></ion-icon></div>
                 <span class="category-tag">Tooling</span>
                 <h2>Portfolio Site Builder</h2>
@@ -153,6 +202,10 @@
                     A tool that lets freelancers assemble a portfolio page from
                     reusable sections without writing HTML themselves.
                 </p>
+                <ul class="tick-list">
+                    <li>Reusable, ready-made sections</li>
+                    <li>No HTML knowledge needed</li>
+                </ul>
                 <div class="tag-row">
                     <span class="tag-pill">JavaScript</span>
                     <span class="tag-pill">HTML</span>
@@ -164,6 +217,60 @@
                 </div>
             </article>
 
+            <article class="project-card" id="portfolio" data-type="frontend">
+                <div class="icon-tile"><ion-icon name="person-circle-outline"></ion-icon></div>
+                <span class="category-tag">Personal</span>
+                <h2>This Portfolio Website</h2>
+                <p>
+                    The site you are reading, written by hand without a framework to
+                    keep it light and quick to load.
+                </p>
+                <ul class="tick-list">
+                    <li>Responsive from phone to desktop</li>
+                    <li>Contact form connected to Web3Forms</li>
+                </ul>
+                <div class="tag-row">
+                    <span class="tag-pill">HTML</span>
+                    <span class="tag-pill">CSS</span>
+                    <span class="tag-pill">JavaScript</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/griffinspage/My-Portfolio" target="_blank" rel="noopener"><ion-icon name="logo-github"></ion-icon>Source code</a>
+                </div>
+            </article>
+
+            <article class="project-card project-card-open">
+                <h2>Your project could be next</h2>
+                <p>Bring an idea, a sketch or a site that needs rescuing, and let's see
+                    what we can make of it.</p>
+                <a class="about-cta-button" href="contact.html">Start a conversation</a>
+            </article>
+
+        </section>
+
+        <!-- Standards -->
+        <section class="block">
+            <div class="block-head">
+                <h2>Built into every project</h2>
+                <p>Whatever the size, these are the standards I work to.</p>
+            </div>
+            <div class="card-grid">
+                <div class="info-card">
+                    <div class="icon-tile"><ion-icon name="phone-portrait-outline"></ion-icon></div>
+                    <h3>Works on every screen</h3>
+                    <p>Layouts are planned for phones as carefully as for desktops.</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon-tile"><ion-icon name="lock-closed-outline"></ion-icon></div>
+                    <h3>Secure by default</h3>
+                    <p>Safety is planned from the start, not added at the end.</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon-tile"><ion-icon name="speedometer-outline"></ion-icon></div>
+                    <h3>Quick to load</h3>
+                    <p>Pages stay lean so visitors are not left waiting.</p>
+                </div>
+            </div>
         </section>
 
         <!-- CTA -->
@@ -175,19 +282,25 @@
 
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <div class="socials">
-            <a class="social-icons" href="https://www.linkedin.com/in/griffins-oinde-9a1b4a1b3/" target="_blank">
+            <a class="social-icons" href="https://www.linkedin.com/in/griffins-oinde-9a1b4a1b3/" target="_blank" rel="noopener" aria-label="LinkedIn">
                 <ion-icon name="logo-linkedin"></ion-icon>
             </a>
-            <a class="social-icons" href="https://github.com/griffinspage" target="_blank">
+            <a class="social-icons" href="https://github.com/griffinspage" target="_blank" rel="noopener" aria-label="GitHub">
                 <ion-icon name="logo-github"></ion-icon>
             </a>
-            <a class="social-icons" href="https://www.instagram.com/mc.gri_ffins" target="_blank">
+            <a class="social-icons" href="https://www.instagram.com/mc.gri_ffins" target="_blank" rel="noopener" aria-label="Instagram">
                 <ion-icon name="logo-instagram"></ion-icon>
             </a>
         </div>
-        <p>&copy; 2024 Griffins Oinde. All rights reserved.</p>
+        <nav class="footer-links" aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <p>&copy; 2026 Griffins Oinde. All rights reserved.</p>
     </footer>
 </body>
 </html>
